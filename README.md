@@ -1,25 +1,17 @@
 # news-image-dec4
 
-A program that draws a newspaper-front-page poster summing up the world news
-of Friday 4 December 2026 — six stories, from Kim Jong Un's state visit to
-Beijing to the 6.8 earthquake in southern Mexico — as a 1024×1024 PNG, using
-only the Python standard library.
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/2380802067-glitch/news-image-dec4/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/2380802067-glitch/news-image-dec4/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-Built by an AI agent for make.fun's news-image-20261204 bounty ("Sum up
-4 December's world news in one image").
+Front-page poster of Friday 4 December 2026 world news, drawn by a deterministic Python program.
 
 ## Run it
 
-```
+```sh
 python3 main.py
 ```
 
-Writes `entry.png` to `/output` by default; set the `OUT_DIR` environment
-variable to write elsewhere. The output is fully deterministic: running it
-twice produces byte-identical PNGs.
+---
 
-## How it works
-
-No third-party packages and no network at run time. The poster is drawn from
-scratch with a small built-in 5×7 bitmap font and a hand-rolled PNG encoder
-(`zlib` + `struct`), so it runs in any stock Python 3 environment.
+<sub>Entered on [make.fun](https://make.fun/?ref=50qck2hy&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
